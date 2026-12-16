@@ -1,0 +1,32 @@
+Prime Number Theorem and More — partial port, 2026-12-16
+
+Source: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd
+Commit 471f10c8164d59ed782680c5cd5d884e632e43c9 (Lean 4.36.0).
+See LICENSE (Apache 2.0) and CITATION.cff, copied unchanged from the same
+revision. The upstream proof is due to the participants of that project,
+organized by Alex Kontorovich and Terence Tao. Only the 13-module local import
+closure of PrimeNumberTheoremAnd.MediumPNT is included. No upstream scripts
+were used. Lean 4.34.1, mathlib d13f23b723b8a846827a245b89c10fc7d3f11612.
+
+For each file, removed Architect imports, blueprint attributes and markup;
+retained the mathematical declarations and their proofs. Added a port header
+and made autoImplicit/relaxedAutoImplicit = false explicit. Local proof changes
+compared with this presentation-only transformation:
+ * MellinCalculus: refine Integrable.piecewise with Smeas (MeasurableSet,
+   rather than the later NullMeasurableSet API).
+ * ZetaBounds: two uses of ENNReal.add_sub_cancel_left ENNReal.one_ne_top
+   instead of ENNReal.addLECancellable_iff_ne_top and the general tsub simp.
+ * MediumPNT: revert identifier spellings eNorm / nnNorm to enorm / nnnorm
+   in the Dirichlet-integrability and continuity proofs (lines 190–213, 2460).
+
+Related application in Singmaster/MRSTT/PNT.lean (not part of this library):
+Mohammad Razeghi, SingmasterBounds at 6bbbb9385706b1188192799e5a863deb31f4d0e1
+(see LICENSE-SingmasterBounds). We use MediumPNT, whose exponential error
+involves (log x)^(1/10), instead of StrongPNT's (log x)^(1/2). For any d > 0,
+the substitution v = (log x)^(1/d) reduces the required little-o estimate
+to v^(d*A)/exp(c*v) → 0. This gives the same power-of-log estimate for every
+A >= 0 and every x >= 2. The original theorem statements, including the
+auxiliary square-root case, have not been weakened or otherwise changed.
+
+For the clean release build, follow the verification instructions in
+the root README. Use this project alone on the Lean search path.

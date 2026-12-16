@@ -1,0 +1,3 @@
+# Preserve the exact bytes recorded in SHA256SUMS, including on Windows.
+* -text -filter
+*.pdf binary

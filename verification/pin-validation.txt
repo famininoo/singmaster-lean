@@ -1,0 +1,15 @@
+Release preflight: pinned sources and statement equality
+Lean compiler: 4.34.1, x86_64-unknown-linux-gnu, 5045d0056413266e57c625dcd7c365b10e377c52.
+Lake loaded the release manifest using fresh checkouts at all nine recorded Git revisions.
+The manifest remained byte-identical after the check.
+
+The target in BoardTarget.lean transcribes the proposition and solution-set
+definition from Formal Conjectures at 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+Lean elaborated it separately and accepted the definitional equality with
+the proof project's independent target. No external placeholder theorem was imported.
+'Board.matchesIndependentTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The upstream license Git blobs match the copies distributed with the proof:
+OpenAI math d8a83e95f2784780115951f4e26343f0de305676 LICENSE 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64
+SingmasterBounds 6bbbb9385706b1188192799e5a863deb31f4d0e1 LICENSE a1ebc2e432351ebca9c9bbf925109c69ed7177bd
+PrimeNumberTheoremAnd 471f10c8164d59ed782680c5cd5d884e632e43c9 LICENSE 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64

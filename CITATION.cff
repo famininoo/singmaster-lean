@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the exact release or commit that was checked."
+title: "Singmaster’s Conjecture and an Eventual Bound of Eight: A Lean 4 Formalization"
+authors:
+  - name: "Singmaster Lean project"
+repository-code: "https://github.com/famininoo/singmaster-lean"
+version: 1.0.0
+date-released: 2026-12-16
+keywords:
+  - Singmaster conjecture
+  - Pascal triangle
+  - Lean
+  - formal proof

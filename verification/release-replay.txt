@@ -1,0 +1,56 @@
+Clean project build and kernel replay against pinned external dependency objects.
+No development-tree project objects were used. Non-failing style warnings omitted.
+The two replay implementations share Lean object loading and closure selection.
+
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Dependencies: using declared pinned checkouts with prebuilt external objects.
+Dependency Cli: e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+Dependency LeanSearchClient: ddf04cf3949fa556442341e87d47f9f6e6074707
+Dependency Qq: 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+Dependency aesop: 355695d523e41d0554926416cba2a2b3544fbbc9
+Dependency batteries: f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+Dependency importGraph: e928b72544873815af278d38681b31c0293588e3
+Dependency mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612
+Dependency plausible: 118aa17ee84656b8bd727fef7c458ee8c833385c
+Dependency proofwidgets: 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+uniform: finding the imports of 756 sources.
+uniform: 100/756 compiled.
+uniform: 200/756 compiled.
+uniform: 300/756 compiled.
+uniform: 400/756 compiled.
+uniform: 500/756 compiled.
+uniform: 600/756 compiled.
+uniform: 700/756 compiled.
+uniform: 756/756 compiled from source in 1116.5s.
+OK: theorem type matches the separately elaborated target.
+OK: compared types, universes, available bodies and declaration kinds for 6173 constants reachable from the target and three standard axioms.
+'Singmaster.singmaster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Singmaster.singmaster_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reachable constants: 112651; axioms: [Quot.sound, Classical.choice, propext]
+OK: fresh kernel replay of Singmaster.singmaster_explicit
+Reachable constants: 112651; axioms: [Quot.sound, Classical.choice, propext]
+Lean4Lean replayed 110380 declarations
+OK: fresh Lean4Lean replay of Singmaster.singmaster_explicit
+PASS uniform (1809.4s total).
+eventual-eight: finding the imports of 1159 sources.
+eventual-eight: 100/1159 compiled.
+eventual-eight: 200/1159 compiled.
+eventual-eight: 300/1159 compiled.
+eventual-eight: 400/1159 compiled.
+eventual-eight: 500/1159 compiled.
+eventual-eight: 600/1159 compiled.
+eventual-eight: 700/1159 compiled.
+eventual-eight: 800/1159 compiled.
+eventual-eight: 900/1159 compiled.
+eventual-eight: 1000/1159 compiled.
+eventual-eight: 1100/1159 compiled.
+eventual-eight: 1159/1159 compiled from source in 1448.1s.
+OK: theorem type matches the separately elaborated target.
+OK: compared types, universes, available bodies and declaration kinds for 6173 constants reachable from the target and three standard axioms.
+'Singmaster.eventual_eight_and_3003' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reachable constants: 119811; axioms: [Quot.sound, Classical.choice, propext]
+OK: fresh kernel replay of Singmaster.eventual_eight_and_3003
+Reachable constants: 119811; axioms: [Quot.sound, Classical.choice, propext]
+Lean4Lean replayed 117388 declarations
+OK: fresh Lean4Lean replay of Singmaster.eventual_eight_and_3003
+PASS eventual-eight (2226.0s total).

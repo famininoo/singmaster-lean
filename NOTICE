@@ -1,0 +1,28 @@
+Singmaster Lean project
+=======================
+
+This distribution contains selected mathematical sources and ports.
+
+OpenAI mathematics release
+  https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676
+  The OAI/ files are unchanged upstream files. Selected arguments and
+  constructions are adapted in Singmaster/ and Growing07/ as recorded
+  in both PORTS.md files. The upstream license is in OAI-LICENSE.txt.
+
+SingmasterBounds, Mohammad Razeghi
+  Copyright 2026 Mohammad Razeghi
+  https://github.com/razeghi71/SingmasterBounds/tree/6bbbb9385706b1188192799e5a863deb31f4d0e1
+  Defs, LeftHalf and the MRSTT tree are ports. The port also adapts
+  the upstream interior composition in Inner.lean. See the port
+  records and in-file notices. The license is in LICENSE-SingmasterBounds.
+
+Prime Number Theorem and More, Alex Kontorovich, Terence Tao and contributors
+  https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/471f10c8164d59ed782680c5cd5d884e632e43c9
+  The MediumPNT proof closure is ported to the pinned Lean toolchain.
+  The original license and citation data are in PrimeNumberTheoremAnd/.
+
+The analytic interior theorem is due to Kaisa Matomäki, Maksym Radziwiłł,
+Xuancheng Shao, Terence Tao and Joni Teräväinen (DOI 10.1093/qmath/haac006).
+
+The formalized proof development and its exposition involved substantive
+contributions by GPT-6.3 Astra. GitHub release contact: famininoo.
